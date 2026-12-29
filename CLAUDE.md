@@ -52,6 +52,7 @@ Each idea is filed under `birthday`, `christmas` or `other` plus a year; with no
 ### API Authentication Patterns
 - **Most routes:** Clerk session via `auth()` from `@clerk/nextjs/server`
 - **`/api/ingest`:** Custom `x-api-key` header (matches user's `apiKey` field)
+- **`/api/birthdays`:** Same `x-api-key` header. Read-only list of `{ id, name, month, day }` for contacts with a birthday; the family wall frame (frame-core) imports it every 15 minutes, so keep the shape stable
 - **`/api/webhooks/clerk`:** Svix signature verification
 - **`/api/telegram/webhook`:** Open (Telegram handles security)
 - **`/api/cron/*`:** Bearer token matching `CRON_SECRET` env var

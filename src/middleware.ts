@@ -4,6 +4,7 @@ const isPublicRoute = createRouteMatcher([
   "/sign-in(.*)",
   "/sign-up(.*)",
   "/api/ingest", // API key auth, not Clerk session
+  "/api/birthdays", // API key auth, read by the family wall frame
   "/api/webhooks(.*)", // Clerk webhooks
   "/api/telegram/webhook", // Telegram bot webhook
   "/api/cron(.*)", // Cron endpoints (protected by CRON_SECRET)
